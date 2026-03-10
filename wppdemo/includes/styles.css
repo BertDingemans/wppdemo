@@ -1,0 +1,287 @@
+/* CSS Wijziweb*/
+
+body {
+	margin-top:0px;
+	margin-left:1px;
+	text-align:left;
+	background-color: #FFFFFF;
+	color: #000000;
+	font-family: Verdana, Arial, Helvetica, Sans-serif;
+	font-size: 100%;
+	padding:0;
+	background:#ffffff;
+}
+
+td.label
+{
+	vertical-align: top;
+	text-align: left;
+	width: 35%; 
+}
+
+	
+
+input[disabled]{ background-color:#EEEEEE;}
+
+a:link, a:visited {
+	color:#000;
+	}
+
+a:hover, a:active {
+	color:#8D262C;
+	text-decoration:underline;
+}
+
+img {
+	border:none;
+}
+
+h1 {
+	font-family: Verdana, Arial, Helvetica, Sans-serif;
+	margin-bottom:5px;
+	color:#387577;
+	font-size: 200%;
+	font-weight: normal;
+	padding-bottom: 20px;
+	line-height:1.2em;
+}
+
+h2 {
+	font-size: 150%;
+	font-family: Verdana, Arial, Helvetica, Sans-serif;
+	font-weight: bold;
+	padding-bottom: 15px;
+	color:#000;
+}
+
+h3 {
+	font-size:125%;
+	font-family: Verdana, Arial, Helvetica, Sans-serif;
+	color:#3E3E3E;
+	font-weight:bold;
+	margin:0;
+}
+
+form {
+	margin:0;
+	padding:0;
+}
+
+/* Specific */
+img.thumbhome {
+	float:left;
+	margin:30px 30px 20px 0;
+}
+
+img.arrow {
+	vertical-align:top;
+}
+
+img.bannerright {
+	margin:0 0 30px 0;
+}
+table.menuStaticMenuItem
+{
+	background-color:#f6853f;
+	height:16px;
+}
+table.menuMain
+{
+	background-color:#f6853f;
+}
+
+td.td_mainmenu
+{
+	background-color:#f6853f;
+}
+td.loginmenu
+{
+	background-color:#f6853f;
+	padding-left:10px;
+	vertical-align:middle;
+	height:17px;
+}
+
+td.tdHeader
+{
+	border-left:1px solid #666;
+	height:21px;
+}
+a.menuStaticMenuItem:nolink{color:#ffffff;cursor:hand;}
+a.menuStaticMenuItem, a.menuStaticMenuItem:visited, a.menuStaticMenuItem:hover
+{
+	color:#ffffff;
+	text-decoration:none;
+	cursor:hand;
+}
+a.menuStaticHover, a.menuStaticHover:visited, a.menuStaticHover:hover
+{
+	color:#ffffff;
+	text-decoration:none;
+	cursor:hand;
+}
+a.menuDynamicHover, a.menuStaticHover:visited, a.menuStaticHover:hover
+{
+	color:#ffffff;
+	text-decoration:none;
+}
+table.menuDynamicHover:hover
+{
+	width:200px;
+	height:20px;
+	padding-top:3px;
+	padding-left:2px;
+	background-color:#ed8240;
+}
+a.menuDynamicMenu, a.menuDynamicMenu:visited, a.menuDynamicMenu:hover
+{
+	color:#ffffff;
+	text-decoration:none;
+}
+a.menuDynamicSelected, a.menuDynamicSelected:visited, a.menuDynamicSelected:hover
+{
+	color:#ffffff;
+	text-decoration:none;
+}
+a.menuDynamicMenuItem, a.menuDynamicMenuItem:visited, a.menuDynamicMenuItem:hover
+{
+	color:#ffffff;
+	text-decoration:none;
+}
+table.menuDynamicMenuItem
+{
+	width:200px;
+	height:20px;
+	padding-top:3px;
+	padding-left:2px;
+	background-color:#f78c50;
+}
+a.menuStaticSelected
+{
+	color:#ffffff;
+	text-decoration:none;
+}
+
+
+
+/* Default Layout */
+#maincontainer {
+	width:940px;
+	margin:0px 0px 0px 0px;
+	padding:0px 0px 0px 0px;
+}
+
+#mainmenu {
+	float:left;
+	text-align:left;
+	width:938px;
+	height:31px;
+	margin:0;
+	padding:0px 0 0 0;
+	border-left:1px solid #666;
+	border-right:1px solid #666;
+	background:url(../images/bgnav.jpg) top center no-repeat;
+}
+#menu {
+	width:938px;
+	position: absolute;
+	text-align: left;
+	float: left;
+	background: transparent;
+	margin: 0px auto 0px 10px;
+	padding:0;
+} 
+#header
+{
+	margin:3px 0px 0px 0px;
+	height:109px;
+	background-repeat:no-repeat;
+	background-position:right;
+	vertical-align:top;
+	background-image:url('../images/img.jpg');
+}
+#content { 
+   clear: left; 
+}
+/* end Main menu */
+
+
+#contentcontainer {
+	float:left;
+	background:#fff;
+	width:938px;
+	border-left:1px solid #666;
+	height:566px;
+	border-right:1px solid #666;
+	overflow:auto;
+	border-bottom:1px solid #666;
+	margin-top:0px;
+
+}
+
+#footer {
+	float:left;
+	width:940px;
+	height:100px;
+	background:url(../images/bgfooter.jpg) top center no-repeat;
+	margin:0;
+	padding:10px 0 0 0;
+	text-align:center;
+}
+
+#footer a {
+	margin:0 20px 0 20px;
+	padding:0 0 0 0;
+	color:#666;
+	text-decoration:none;
+}
+
+/* Template Homepage */
+#leftframehome {
+	float:left;
+	text-align:left;
+	width:289px;
+	border-right:1px #ccc solid;
+	margin:30px 0 0 0;
+	padding:40px;
+}
+
+#rightframehome {
+	float:right;
+	text-align:left;
+	width:508px;
+	height:200px;
+	margin:30px 0 0 0;
+	padding:10px 30px 20px 30px;
+}
+
+/* Template Default */
+#leftframe {
+	float:left;
+	width:190px;
+	margin:40px 0 0 0;
+	padding:0 0 0 10px;
+}
+
+#midframe {
+	float:left;
+	text-align:left;
+	width:490px;
+	margin:40px 0 0 0;
+	padding:0 20px;
+}
+
+#formframe {
+	float:left;
+	text-align:left;
+	width:840px;
+	margin:40px 0 0 0;
+	padding:0 20px;
+}
+
+#rightframe {
+	float:right;
+	width:208px;
+	margin:40px 0 0 0;
+	padding:0;
+}

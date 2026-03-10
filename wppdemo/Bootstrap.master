@@ -1,0 +1,183 @@
+﻿<%@ Master Language="VB" CodeFile="Bootstrap.master.vb" Inherits="Bootstrap" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="author" content="">
+    <title>AddOns for Sparx Enterprise Architect</title>
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,400i,700,700i,900,900i&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src='dla_validatie.js' type="text/javascript"></script>
+    <script src='ts_picker.js' type="text/javascript"></script>
+    <script type="text/javascript" src="js/tinymce/tinymce.min.js"></script>
+    <script type="text/javascript">
+        tinymce.init({
+            selector: "textarea.htmlarea",
+            language: "en",
+            relative_urls: false,
+            convert_urls: false,
+            theme: "modern",
+            plugins: [
+                "advlist autolink lists link image charmap print preview hr anchor pagebreak",
+                "searchreplace wordcount visualblocks visualchars code fullscreen"
+            ],
+            toolbar1: "insertfile undo redo | styleselect | bold italic | alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | link image",
+            toolbar2: "print preview  forecolor backcolor",
+            image_advtab: true
+        });
+    </script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="Default.aspx" target="_parent">Web Publication Platform</a>
+            <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="Default.aspx" target="_parent">Home</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="indexnl.aspx#publicaties" id="navbarDropdownStartpaginas" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Subjects
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownStartpaginas">
+                            <%
+                                Dim objMF As New DLAFormFactory.DLAFormfactory.MenuFactory()
+                                objMF.SetTemplate("<a class=""dropdown-item"" target=""_parent"" href=""#link#"">#title#</a>")
+
+                                objMF.Load("Startpaginamenu")
+                                Response.Write(objMF.GetStaticMenu())
+                            %>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownOverzichten" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Repository
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownOverzichten">
+                            <%
+                                objMF.ClearStaticMenu()
+                                objMF.Load("Overzichtmenu")
+                                Response.Write(objMF.GetStaticMenu())
+                            %>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownExtra" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Extra
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownExtra">
+                            <%
+                                objMF.ClearStaticMenu()
+                                objMF.Load("Extramenu")
+                                Response.Write(objMF.GetStaticMenu())
+                            %>
+                        </div>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownDeelnemer" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Participant
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdownDeelnemer">
+                            <%
+                                objMF.ClearStaticMenu()
+                                objMF.Load("Deelnmenu")
+                                Response.Write(objMF.GetStaticMenu())
+                            %>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="ContactEN.aspx">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <br />
+    <br />
+    <br />
+    <!-- Page Content -->
+    <div class="container">
+
+        <!-- Page Heading/Breadcrumbs 
+      <h1 class="mt-4 mb-3">404
+        <small>Page Not Found</small>
+      </h1>
+        -->
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+
+        <div class="col-lg-12 mb-12">
+            <div class="card h-100">
+                <h4 class="card-header bg-success">Links 2 Tags</h4>
+                <div class="card-body">
+                    <%
+                        Dim objTC As New DLAFormFactory.DLAFormfactory.DLATagCloud("SELECT trefwoorden FROM WEBCONTENT WHERE websection<>'Algemeen' ", "trefwoorden", "frmSearchList.aspx?module=webcontent&mode=direct&languagecode=EN&searchfor=")
+                        Dim strTags As String
+                        strTags = objTC.Load()
+                        Response.Write(strTags)
+                    %>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- /.container -->
+    <!-- Footer -->
+    <footer class="py-3 bg-light">
+        <div class="container">
+
+            <p class="m-0 text-center text-black">
+                Copyright &copy; Interactory&nbsp;
+                <img src="Images/interactoryLogo.png" height="40px" />
+                Template by ColorLib
+            </p>
+            <span class="badge align-content-sm-end">Logged in 
+                <% Response.Write(DLAFormFactory.DLAFormfactory.DLASessionCookie.GetLoginName() & " " & DLAFormFactory.DLAFormfactory.DLASessionCookie.GetCookieValue("Weblevel") & " | " & DLAFormFactory.DLAFormfactory.DLASessionCookie.GetLanguage())    %>
+            </span>
+
+
+        </div>
+        <!-- /.container -->
+    </footer>
+
+    <!-- loader -->
+    <div id="ftco-loader" class="show fullscreen">
+        <svg class="circular" width="48px" height="48px">
+            <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+            <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00" />
+        </svg>
+    </div>
+
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

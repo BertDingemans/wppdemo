@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11520.95 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "wppdemo", ".", "{43270D6C-889D-EF38-F5A4-7F13C7CA1A6B}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.7.2"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_57778"
+		Debug.AspNetCompiler.PhysicalPath = "..\..\..\..\..\Werkmap\wppdemo\wppdemo\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_57778\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_57778"
+		Release.AspNetCompiler.PhysicalPath = "..\..\..\..\..\Werkmap\wppdemo\wppdemo\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_57778\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "57778"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43270D6C-889D-EF38-F5A4-7F13C7CA1A6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43270D6C-889D-EF38-F5A4-7F13C7CA1A6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FEAB31FD-0F59-42E8-B760-4B572D390146}
+	EndGlobalSection
+EndGlobal
